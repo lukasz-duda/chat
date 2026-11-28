@@ -72,3 +72,4 @@ Read more:
 - [The Agent–User Interaction (AG-UI) Protocol](https://docs.ag-ui.com/introduction)
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
 - [Agent2Agent (A2A) Protocol](https://a2a-protocol.org/latest/)
+- [MCP Inspector](https://github.com/modelcontextprotocol/inspector#readme)
